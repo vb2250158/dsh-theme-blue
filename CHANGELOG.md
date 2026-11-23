@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-rc.8.22 (2026-11-23)
+
+- 声明支持 DSH 0.2.3-alpha.2 源码 Web，并保留原有 rc.1 与 rc.5 安装支持。沿用现有蓝色配色和设置图标。
+- Declare support for DSH 0.2.3-alpha.2 source Web and retain installation support for rc.1 and rc.5. Keep the existing blue palettes and settings icons.
+
 ## 0.1.0-rc.8.21 (2026-11-19)
 
 - 声明支持验证过的 DSH 0.2.2-rc.5 源码 Web，并保留原有 rc.1 安装支持。
