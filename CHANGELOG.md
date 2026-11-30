@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-rc.8.23 (2026-11-30)
+
+- 声明支持 DSH 0.2.3-alpha.3 源码 Web。蓝色配色、设置图标和原有宿主支持保持兼容。
+- Declare support for DSH 0.2.3-alpha.3 source Web with the existing blue palettes and settings icons. Keep admission for previously verified hosts.
+
 ## 0.1.0-rc.8.22 (2026-11-23)
 
 - 声明支持 DSH 0.2.3-alpha.2 源码 Web，并保留原有 rc.1 与 rc.5 安装支持。沿用现有蓝色配色和设置图标。

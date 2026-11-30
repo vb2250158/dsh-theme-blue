@@ -30,7 +30,9 @@ test('real Cordis disposal restores underlying tokens, DOM and settings icons ac
   try {
     const { ThemeRuntime } = loadBundle(resolve(sourceRoot, 'packages/client/ui-theme/lib/client.js'), dom.window.document, name => {
       // These UI-only imports are unused by ThemeRuntime; the actual service runs unmodified.
-      if (name === '@deepseek-ai/dsh-client-ui-primitives') return { ICON_SYMBOLS: {} }
+      if (name === '@deepseek-ai/dsh-client-ui-primitives' || name === '@deepseek-ai/dsh-client-ui-primitives/client') {
+        return { ICON_SYMBOLS: {} }
+      }
       if (name === '@deepseek-ai/dsh-client-store') return {}
       return coreRequire(name)
     })
