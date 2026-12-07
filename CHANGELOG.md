@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-rc.8.24 (2026-12-07)
+
+- 支持 DSH 0.2.3-alpha.4 源码 Web，沿用现有蓝色浅深配色、设置图标和外观偏好。
+- Support DSH 0.2.3-alpha.4 source Web with the existing blue palettes, settings glyphs, and appearance preferences.
+
 ## 0.1.0-rc.8.23 (2026-11-30)
 
 - 声明支持 DSH 0.2.3-alpha.3 源码 Web。蓝色配色、设置图标和原有宿主支持保持兼容。
