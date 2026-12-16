@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-rc.8.26 (2026-12-17)
+
+- 蓝色主题支持 DSH 0.3.0-rc.3，保留原有宿主版本和配色。
+- Admit DSH 0.3.0-rc.3 and keep earlier host versions and palettes.
+
 ## 0.1.0-rc.8.25 (2026-12-15)
 
 - 声明支持 DSH 0.3.0-rc.2 源码 Web，保留已验收宿主和蓝色配色及设置图标。
