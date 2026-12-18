@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-rc.8.27 (2026-12-19)
+
+- 蓝色主题的宿主与依赖版本范围新增 DSH 0.3.0-rc.4。
+- The theme now accepts DSH 0.3.0-rc.4 in its engine and peer requirements.
+
 ## 0.1.0-rc.8.26 (2026-12-17)
 
 - 蓝色主题支持 DSH 0.3.0-rc.3，保留原有宿主版本和配色。
