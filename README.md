@@ -1,6 +1,6 @@
 # dsh-theme-blue
 
-This release targets DSH 0.4.0-alpha.2 source Web with the public settings icon slot. See [environment details](docs/dsh-0.2-compatibility.md).
+Version 0.1.0-rc.8.30 targets DSH 0.4.0-alpha.2 source Web with the public settings icon slot. See [environment details](docs/dsh-0.2-compatibility.md).
 
 蓝色浅色与深色配色、设置导航图标和可撤销的界面样式。
 
@@ -68,3 +68,5 @@ MIT
 The plugin list shows **Blue theme** in English and **蓝色主题** in Chinese, following the DSH interface language. `locale/en.json` and `locale/zh.json` provide the title and description; `icon.svg` supplies self-contained artwork. The package exports and publishes these resources. The icon is adapted from Lucide; see [ICON_LICENSE.txt](ICON_LICENSE.txt).
 
 The icon uses a centered 36 × 36 viewBox to leave more space around the artwork inside the plugin icon frame.
+
+> 0.1.0-rc.8.31 的兼容目标为 DSH 0.4.0-rc.1（上游 a27af8b2726eccfcbdbffc1c79b5100248bb81bc）；测试与部署结果待单独确认。
